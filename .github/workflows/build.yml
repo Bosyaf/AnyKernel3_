@@ -1592,6 +1592,22 @@ jobs:
           CONFIG_HZ_300=y
           # CONFIG_HZ_1000 is not set
           CONFIG_HZ=300
+          CONFIG_NET_SCH_CODEL=y
+          CONFIG_NET_SCH_FQ_CODEL=y
+          # CONFIG_NET_SCH_CAKE is not set
+          CONFIG_NET_SCH_FQ=y
+          # CONFIG_NET_SCH_HHF is not set
+          # CONFIG_NET_SCH_PIE is not set
+          CONFIG_NET_SCH_INGRESS=y
+          # CONFIG_NET_SCH_PLUG is not set
+          # CONFIG_NET_SCH_ETS is not set
+          CONFIG_NET_SCH_DEFAULT=y
+          CONFIG_DEFAULT_FQ=y
+          # CONFIG_DEFAULT_CODEL is not set
+          # CONFIG_DEFAULT_FQ_CODEL is not set
+          # CONFIG_DEFAULT_SFQ is not set
+          # CONFIG_DEFAULT_PFIFO_FAST is not set
+          CONFIG_DEFAULT_NET_SCH="fq"
           CONFIG_DEBUG_KERNEL=y
           CONFIG_TMPFS_XATTR=y
           CONFIG_TMPFS_POSIX_ACL=y
