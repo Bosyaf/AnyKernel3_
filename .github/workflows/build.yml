@@ -1594,7 +1594,6 @@ jobs:
           CONFIG_HZ=300
           CONFIG_NET_SCH_CODEL=y
           CONFIG_NET_SCH_FQ_CODEL=y
-          # CONFIG_NET_SCH_CAKE is not set
           CONFIG_NET_SCH_FQ=y
           # CONFIG_NET_SCH_HHF is not set
           # CONFIG_NET_SCH_PIE is not set
