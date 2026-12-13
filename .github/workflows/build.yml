@@ -1580,6 +1580,18 @@ jobs:
           # （该校验由 scripts/kleaf_fixes/disable_check_defconfig.py 关闭）。
           grep -q '^CONFIG_KALLSYMS_ALL=y$' "$DEFCONFIG" || echo 'CONFIG_KALLSYMS_ALL=y' >> "$DEFCONFIG"
           cat >> "$DEFCONFIG" << 'EOF'
+          CONFIG_WQ_POWER_EFFICIENT_DEFAULT=y
+          # CONFIG_IDLE_INJECT is not set
+          CONFIG_THERMAL_DEFAULT_GOV_POWER_ALLOCATOR=y
+          CONFIG_THERMAL_GOV_STEP_WISE=y
+          CONFIG_THERMAL_GOV_POWER_ALLOCATOR=y
+          # CONFIG_THERMAL_DEFAULT_GOV_WISE is not set
+          CONFIG_SCHED_CLUSTER=y
+          # CONFIG_HZ_100 is not set
+          # CONFIG_HZ_250 is not set
+          CONFIG_HZ_300=y
+          # CONFIG_HZ_1000 is not set
+          CONFIG_HZ=300
           CONFIG_DEBUG_KERNEL=y
           CONFIG_TMPFS_XATTR=y
           CONFIG_TMPFS_POSIX_ACL=y
